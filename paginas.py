@@ -305,10 +305,12 @@ CASOS = heroe_interior("Casos de éxito", "La confianza se construye con datos",
 # Agenda: (fecha visible, lugar, título, descripción, sector, enlace, en Colombia, último día AAAA-MM-DD).
 # Los eventos cuyo último día ya pasó no se generan, y en la página publicada se ocultan solos.
 EVENTOS_LISTA = [
-    ("22–24 oct", "Santo Domingo, R. Dominicana", "Bolsa Turística del Caribe (BTC) 2026", "Hotel El Embajador. Edición de 30 años de la feria de turismo de referencia en República Dominicana.", "Turismo", "https://www.btc.com.do/", False, "2026-10-24"),
-    ("16–18 nov", "Barbados", "CHIEF 2026", "Caribbean Hotel & Tourism Association, Wyndham Grand Barbados Sam Lords Castle. Foro de la industria hotelera.", "Turismo y hospitalidad", "https://caribbeanhotelandtourism.com/events/", False, "2026-11-18"),
-    ("16–19 nov", "Barbados", "Taste of the Caribbean 2026", "Caribbean Hotel & Tourism Association. Competencia culinaria e intercambio con proveedores de alimentos y bebidas.", "Alimentos y gastronomía", "https://caribbeanhotelandtourism.com/events/", False, "2026-11-19"),
-    ("27–29 nov", "Paramaribo, Surinam", "Suriname Tourism & Food Festival 2026", "Torarica Resort. La principal feria de turismo de Surinam.", "Turismo y alimentos", None, False, "2026-11-29"),
+    ("27–29 ene", "Ciudad de Panamá", "Foro Económico Internacional y Rueda de Negocios CAF 2027", "Banco de Desarrollo de América Latina y el Caribe. Rueda de negocios con unos 200 compradores de bienes, servicios y turismo, y más de 4.000 citas programadas.", "Rueda de negocios", "https://matchmaking-forum-caf.com/", False, "2027-01-29"),
+    ("24–26 feb", "Bogotá, Corferias", "Vitrina Turística ANATO 2027", "La feria de turismo más importante de Colombia, con expositores nacionales e internacionales.", "Turismo", "https://vitrinaturistica.anato.org/", True, "2027-02-26"),
+    ("6–8 abr", "Ciudad de Panamá", "Expocomer 2027", "Cámara de Comercio, Industrias y Agricultura de Panamá. Feria multisectorial con Expo Logística, Expo Eléctrica y Expo Tech, y rueda de negocios.", "Comercio y logística", "https://www.expocomer.com/", False, "2027-04-08"),
+    ("18–21 may", "Bridgetown, Barbados", "Caribbean Travel Marketplace 2027", "Caribbean Hotel & Tourism Association, Lloyd Erskine Sandiford Centre. El mayor encuentro de negocios de turismo del Caribe (45.ª edición).", "Turismo", "https://www.caribbeantravelmarketplace.com/", False, "2027-05-21"),
+    ("13–15 jul", "Georgetown, Guyana", "Caribbean Energy Week 2027", "Gobiernos, empresas de energía e inversionistas del corredor energético del Caribe: petróleo, gas, GNL y electricidad.", "Energía", None, False, "2027-07-15"),
+    ("15–17 jul", "Trinidad y Tobago", "TIC 2027 – Trade and Investment Convention", "Asociación de Fabricantes de Trinidad y Tobago (TTMA), Centre of Excellence, Macoya. Feria de comercio e inversión con fabricantes, exportadores y compradores.", "Comercio e inversión", "https://ttma.com/tic", False, "2027-07-17"),
 ]
 import datetime as _dt
 PROXIMOS = [e for e in EVENTOS_LISTA if e[7] >= _dt.date.today().isoformat()]
@@ -340,7 +342,7 @@ EVENTOS = heroe_interior("Eventos y actividades", "Eventos del Caribe y Colombia
 <div class="encabezado-seccion"><p class="ante">Próximos eventos</p><h2>Agenda del Caribe y Colombia</h2></div>
 <div class="agenda"{"" if PROXIMOS else " hidden"}>{filas_eventos}</div>
 <p class="aviso" data-sin-eventos{" hidden" if PROXIMOS else ""}>Estamos preparando la próxima agenda. Escríbanos y le contamos qué eventos vienen.</p>
-<p class="fuente" style="margin-top:14px">Agenda verificada el 11 de octubre de 2026 y actualizada el 22 de octubre de 2026 con las fuentes de cada organizador. Las fechas pueden cambiar; confirme con el organizador antes de viajar.</p>
+<p class="fuente" style="margin-top:14px">Agenda verificada el 24 de diciembre de 2026 con las fuentes de cada organizador. Las fechas pueden cambiar; confirme con el organizador antes de viajar.</p>
 </div></section>
 {OCULTAR_PASADOS}
 """ + cta("¿Quiere que su empresa vaya a alguno?", "Le ayudamos a preparar la agenda, los contactos y las reuniones para que cada evento se convierta en negocios.", "Quiero participar")
